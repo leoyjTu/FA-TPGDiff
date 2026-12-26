@@ -1,0 +1,43 @@
+name: universal-ir
+model: denoising
+distortion: ['5d']
+gpu_ids: [0]
+suffix: ~
+manual_seed: 0
+crop_border: 0
+
+sde:
+  max_sigma: 50
+  T: 100
+  schedule: cosine
+  eps: 0.005
+  sampling_mode: posterior
+
+degradation:
+  sigma: 25
+  noise_type: G
+  scale: 4
+
+datasets:
+  test:
+    name: Test
+    mode: MD
+    dataroot: ../../../datasets/val
+    color: RGB
+    patch_size: 256
+    val_max_size: 0
+
+network_G:
+  which_model_G: ConditionalUNet
+  setting:
+    in_nc: 3
+    out_nc: 3
+    nf: 64
+    ch_mult: [1, 2, 4, 8]
+    context_dim: 512
+    struct_context_dim: 256
+    struct_spatial_size: 16
+
+path:
+  pretrain_model_G: ../../experiments/tpgd-sde/universal-ir/models/universal-ir.pth
+  prior: ../../../tpgd/src/logs/priors_B32_5k/checkpoints/best.pt

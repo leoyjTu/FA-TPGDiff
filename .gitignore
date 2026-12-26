@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Training outputs
+experiments/
+results/
+logs/
+runs/
+wandb/
+*.log
+
+# Datasets
+datasets/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# System
+.DS_Store
+Thumbs.db
