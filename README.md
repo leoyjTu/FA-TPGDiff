@@ -36,8 +36,8 @@ FA-TPGDiff extends TPGDiff for all-in-one image restoration. **Fine-Grained Prio
 We recommend using conda to create a clean environment.
 
 ```bash
-conda create -n dvanet python=3.10 -y
-conda activate dvanet
+conda create -n tpgd python=3.10 -y
+conda activate tpgd
 ```
 
 Install PyTorch with CUDA 11.8:
