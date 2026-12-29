@@ -6,15 +6,14 @@
 <!-- <a href='https://arxiv.org/pdf/2608.16793'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>  -->
 
 [Yanjie Tu](https://scholar.google.com/citations?user=4vtRInUAAAAJ)<sup>1</sup> |
-[Qingsen Yan](https://scholar.google.com/citations?user=BSGy3foAAAAJ)<sup>1,2,*</sup> |
-Wei Tang<sup>3</sup> |
+[Qingsen Yan](https://scholar.google.com/citations?user=BSGy3foAAAAJ)<sup>1,*</sup> |
+Wei Tang<sup>1</sup> |
 [Axi Niu](https://scholar.google.com/citations?user=5apnc_UAAAAJ)<sup>1</sup> |
 [Haokui Zhang](https://scholar.google.com/citations?user=m3gPwCoAAAAJ)<sup>1</sup> |
-[Jiantao Zhou](https://scholar.google.com/citations?user=mcROAxAAAAAJ)<sup>4</sup>
+[Jiantao Zhou](https://scholar.google.com/citations?user=mcROAxAAAAAJ)<sup>2</sup>
 
-<sup>1</sup> Northwestern Polytechnical University · <sup>2</sup> Shenzhen Research Institute of Northwestern Polytechnical University<br>
-<sup>3</sup>China Aerospace Science and Technology Corporation<br>
-<sup>4</sup>State Key Laboratory of Internet of Things for Smart City, University of Macau
+<sup>1</sup> Northwestern Polytechnical University
+<sup>2</sup>University of Macau
 
 <sup>*</sup>Corresponding author: [Qingsen Yan](mailto:qingsenyan@nwpu.edu.cn)
 </div>
