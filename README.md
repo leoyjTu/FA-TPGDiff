@@ -15,7 +15,7 @@ Wei Tang<sup>1</sup> |
 <sup>1</sup> Northwestern Polytechnical University
 <sup>2</sup>University of Macau
 
-<sup>*</sup>Corresponding author: [Qingsen Yan](mailto:qingsenyan@nwpu.edu.cn)
+<sup>*</sup>Corresponding author
 </div>
 
 
